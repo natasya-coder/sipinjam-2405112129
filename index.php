@@ -54,6 +54,10 @@ while ($r = mysqli_fetch_assoc($q)) {
 <div class="container mt-4">
     <h3>Sistem Peminjaman Alat Laboratorium</h3>
     <p class="text-muted">Laboratorium Teknik Komputer Jam Layanan 08.00-16.00 WIB</p>
+    
+<div class="alert alert-info mt-3">
+  <strong>Catatan Layanan:</strong> Peminjaman tersedia hingga durasi 14 hari. Keterlambatan pengembalian dikenakan denda Rp5.000/hari.
+</div>
 
     <div class="row">
         <div class="col-md-4">
